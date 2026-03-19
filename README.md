@@ -93,7 +93,7 @@ track_path=C:\Users\user\Documents\track.ps1
 
 ### track_sync
 
-If you use [track.ps1](https://github.com/spinchange/track) for habit and trigger logging, enabling `track_sync` will silently mirror every `spend` and `earn` entry into track as a `CATEGORY:AMOUNT` trigger. Set and forget — no extra commands needed.
+If you use [track](https://github.com/spinchange/track) for habit and trigger logging, enabling `track_sync` will silently mirror every `spend` and `earn` entry into track as a `CATEGORY:AMOUNT` trigger. Set and forget — no extra commands needed.
 
 ```
 track_sync=true
